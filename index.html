@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El Mundo de Greg</title>
+    <meta
+      name="description"
+      content="Una página web moderna, colorida y adaptable inspirada en El Mundo de Greg y aventuras infantiles en el bosque."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">🌲 El Mundo de Greg</a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#home">Inicio</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#galeria">Galería</a>
+        <a href="#aventuras">Aventuras</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar tema">🌙 Modo oscuro</button>
+    </header>
+
+    <main>
+      <section id="home" class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Aventuras de bosque • amistad • imaginación</p>
+          <h1>El Mundo de Greg</h1>
+          <p class="lead">
+            Explora un bosque lleno de secretos, risas y nuevas amistades. Esta página combina color,
+            movimiento y una experiencia adaptable para toda la familia.
+          </p>
+          <a class="cta" href="#personajes">Conoce a los protagonistas</a>
+        </div>
+        <div class="hero-visual">
+          <img src="../TP08/img/1.png" alt="Ilustración de aventura en el bosque" />
+          <div class="badge">Nuevo capítulo</div>
+        </div>
+      </section>
+
+      <section id="personajes" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Personajes principales</p>
+          <h2>Los amigos que dan vida al bosque</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card character-card">
+            <img src="../TP08/img/2.png" alt="Greg explorando el bosque" />
+            <h3>Greg</h3>
+            <p>Curioso, valiente y siempre listo para descubrir un camino distinto.</p>
+          </article>
+          <article class="card character-card">
+            <img src="../TP08/img/3.png" alt="Kelsey liderando una aventura" />
+            <h3>Kelsey</h3>
+            <p>Creativa, energética y con una gran chispa para convertir cada paseo en una gran misión.</p>
+          </article>
+          <article class="card character-card">
+            <img src="../TP08/img/4.png" alt="JP compartiendo su energía" />
+            <h3>JP</h3>
+            <p>Amistoso y alegre, siempre aporta humor, apoyo y mucha imaginación a la aventura.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="aventuras" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Explora</p>
+          <h2>Una experiencia moderna y dinámica</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="card feature-card">
+            <h3>🌟 Diseño colorido</h3>
+            <p>Paletas de bosque, cielo y amanecer para una estética fresca y atractiva.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>📱 Adaptable</h3>
+            <p>El menú, las tarjetas y la galería responden con fluidez a celulares, tablets y pantallas grandes.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>✨ Interacción suave</h3>
+            <p>Animaciones al desplazarte y un modo claro/oscuro para personalizar la experiencia.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="galeria" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Galería</p>
+          <h2>Haz clic para ampliar cada imagen</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="../TP08/img/1.png" alt="Aventura en el bosque 1" class="gallery-item" />
+          <img src="../TP08/img/2.png" alt="Aventura en el bosque 2" class="gallery-item" />
+          <img src="../TP08/img/3.png" alt="Aventura en el bosque 3" class="gallery-item" />
+          <img src="../TP08/img/4.png" alt="Aventura en el bosque 4" class="gallery-item" />
+          <img src="../TP08/img/5.png" alt="Aventura en el bosque 5" class="gallery-item" />
+          <img src="../TP08/img/6.png" alt="Aventura en el bosque 6" class="gallery-item" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <p>Diseñado para vivir aventuras imaginativas y coloridas en el bosque.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button id="closeLightbox" class="close-btn" type="button" aria-label="Cerrar imagen">×</button>
+      <img id="lightboxImage" src="" alt="Imagen ampliada" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
